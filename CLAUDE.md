@@ -1,0 +1,59 @@
+# Checkmate: project notes for Claude Code
+
+Claude Code reads this file automatically at the start of every session. Keep it short and current.
+
+## What this is
+
+Checkmate is a mobile-first web app (installable as a PWA) that gets FDU student-athletes to show up for each other's home games. SAAC runs it. Athletes check in at home games, earn points for their team, and teams compete on a leaderboard. It also gives SAAC and athletics staff one place to tell athletes what's coming up.
+
+Later phases: open it to all FDU students, then clubs and organizations, then other mid-major schools.
+
+Before building any feature, read `docs/PRD.md` (what and why) and `docs/ROADMAP.md` (milestones and what's in or out of scope).
+
+## How to work with me
+
+- I'm Brandon, a solo developer and finance student learning to code by building this. The first time a new concept comes up, explain it in plain language, and tell me *why* you picked an approach over the alternatives.
+- For any change bigger than one file, propose a plan first and wait for my OK.
+- One GitHub issue = one branch = one small pull request.
+- When you finish a task, summarize what changed, how I can test it by hand, and anything I should understand before merging.
+- If I ask for something on the "Later" list (bottom of this file) before launch, remind me it's on that list and ask if I'm sure.
+
+## Stack
+
+- **Next.js** (App Router) + **TypeScript**
+- **Tailwind CSS** for styling
+- **Supabase**: Postgres database, Auth (email one-time code), Row Level Security
+- **Vercel** hosting, with a preview deploy for every pull request
+- **GitHub Actions** scheduled workflow that calls a protected API route to sync the calendar daily (this also keeps the free Supabase project from pausing)
+- **Vitest** for tests
+- Libraries: an established ICS parser (for example `node-ical`) instead of hand parsing; `qrcode` for generating QR codes
+
+## Conventions
+
+- Branch names: `feat/<short-name>`, `fix/<short-name>`, `chore/<short-name>`
+- Commit messages: short, imperative, with the issue number, for example `Add ICS importer (#4)`
+- Never commit secrets. Keys live in `.env.local` (gitignored). List variable *names*, not values, in `.env.example`.
+- Database changes only through migration files in `supabase/migrations/`. Never edit the production database by hand.
+- Every table has Row Level Security policies. Users read and write only their own rows unless they are admins.
+- Every table that holds school data has a `school_id` column, so adding other schools later doesn't need a rewrite.
+- Store times in UTC (`timestamptz`); display them in `America/New_York`.
+- Design for a phone held in one hand at a loud game: big buttons, few taps.
+
+## What must have tests
+
+- ICS parsing, run against the saved fixture `tests/fixtures/fdu-calendar.ics`
+- Home/away detection (by venue, not by the word "vs")
+- Check-in validation: token expiry, event time window, own-team rule, duplicate check-in
+- Points and leaderboard math, including the per-roster team score
+
+## Commands
+
+Fill these in as the project grows.
+
+- `npm run dev`: local dev server
+- `npm test`: run tests
+- `npm run lint`: lint
+
+## Later (not before launch)
+
+Native iOS/Android apps, other schools, a general-student mode, a prize store, push notifications, chat or social features, GroupMe bot.
