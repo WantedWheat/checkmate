@@ -4,7 +4,7 @@ Claude Code reads this file automatically at the start of every session. Keep it
 
 ## What this is
 
-Checkmate is a mobile-first web app (installable as a PWA) that gets FDU student-athletes to show up for each other's home games. SAAC runs it. Athletes check in at home games, earn points for their team, and teams compete on a leaderboard. It also gives SAAC and athletics staff one place to tell athletes what's coming up.
+Checkmate is a mobile-first web app (installable as a PWA) that gets student-athletes to show up for each other's home games. I (Brandon) own and build it. FDU is the pilot school, and its SAAC runs the program on campus through admin accounts. Athletes check in at home games, earn points for their team, and teams compete on a leaderboard. It also gives SAAC and athletics staff one place to tell athletes what's coming up.
 
 Later phases: open it to all FDU students, then clubs and organizations, then other mid-major schools.
 
@@ -36,6 +36,7 @@ Before building any feature, read `docs/PRD.md` (what and why) and `docs/ROADMAP
 - Database changes only through migration files in `supabase/migrations/`. Never edit the production database by hand.
 - Every table has Row Level Security policies. Users read and write only their own rows unless they are admins.
 - Every table that holds school data has a `school_id` column, so adding other schools later doesn't need a rewrite.
+- Nothing school-specific in the code. School name, email domain, venues, colors and feed URL live in the database or a per-school config, so a new school is a new row, not a code change.
 - Store times in UTC (`timestamptz`); display them in `America/New_York`.
 - Design for a phone held in one hand at a loud game: big buttons, few taps.
 

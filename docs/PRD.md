@@ -1,8 +1,8 @@
 # Checkmate: Product Requirements (MVP)
 
-*Working name. It revives FDU SAAC's 2011 "Checkmate Challenge," which gave teams points for supporting each other. Rename it whenever you like.*
+*Working name, which may change. At FDU, the program revives SAAC's 2011 "Checkmate Challenge," which gave teams points for supporting each other.*
 
-Status: draft, December 2026. Owner: Brandon (SAAC VP).
+Status: draft, December 2026. Owner: Brandon, who created and maintains the app. Pilot school: FDU, where SAAC runs the program on campus.
 
 ---
 
@@ -23,6 +23,8 @@ FDU SAAC has a hard time getting student-athletes to show up for other teams' ga
 | **Admins** (SAAC exec board, athletics marketing staff) | Manage points, spotlight games, announcements, hosts, rosters. |
 | **Hosts** | Whoever is at a game showing the check-in code. |
 | Later: all FDU students, clubs, other schools | Not in the MVP. The data model is ready for them. |
+
+**Ownership.** Brandon owns the app: the code, the GitHub repo, and the hosting and database accounts. FDU is the first school using it. At FDU, SAAC runs the program day to day through admin accounts, and athletics marketing supplies prizes. Each school that joins later runs its own program on the same app.
 
 ## 3. Goals for spring 2027
 
@@ -121,6 +123,7 @@ announcements  id, school_id, title, body, created_by, created_at
 - Public leaderboards show first name and last initial only.
 - Row Level Security on every table. Only admins can read everyone's check-ins.
 - A one-page privacy note in plain English, linked from the sign-in screen.
+- A school can ask for a CSV export of its data, or for its data to be deleted, at any time.
 
 ## 9. Not in the MVP
 
@@ -129,7 +132,8 @@ Native apps, other schools, a general-student mode, a prize store, push notifica
 ## 10. Open questions (settle before launch)
 
 - [ ] **Compliance:** can athletes get merch or prizes for attending other teams' games? Are team-level rewards (a trophy, a team meal) simpler? Ask the athletics compliance office in writing.
-- [ ] **Branding:** may the app use the FDU name and Knights marks? Who approves? Keep the design unbranded until someone says yes.
+- [ ] **Partnership:** when you pitch athletics, confirm in a short follow-up email that you own the app, FDU is the pilot school, and you'll export or delete FDU's data whenever they ask.
+- [ ] **Branding:** may FDU's program use the FDU name and Knights marks inside the app? Who approves? Keep the design unbranded until someone says yes.
 - [ ] **Prizes:** what can athletics marketing provide, and when (monthly, or end of season)?
 - [ ] **Admins:** who runs this after the current SAAC exec board turns over?
 - [ ] **Roster sizes:** take them from the fduknights.com roster pages, or have SAAC reps confirm them?
