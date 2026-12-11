@@ -1,8 +1,12 @@
 # Checkmate
 
-Get FDU student-athletes to show up for each other.
+Get student-athletes to show up for each other.
 
-Checkmate is a mobile web app run by FDU SAAC. It shows every Knights event in one place, lets athletes check in at home games with a rotating QR code, and ranks teams on a leaderboard by points per rostered athlete. The name revives SAAC's 2011 Checkmate Challenge.
+Checkmate is a mobile web app that gets student-athletes to each other's games. It shows every event in one place, lets athletes check in at home games with a rotating QR code, and ranks teams on a leaderboard by points per rostered athlete.
+
+**Owner:** built and maintained by Brandon.
+
+**Pilot school:** Fairleigh Dickinson University. FDU's Student-Athlete Advisory Committee (SAAC) runs the program on campus through admin accounts in the app. At FDU, the program revives SAAC's 2011 Checkmate Challenge.
 
 **Status:** building the MVP over winter break 2026-27; target launch is the first week of spring classes.
 
@@ -26,4 +30,4 @@ npm run dev
 
 ## Data
 
-Event data comes from the public FDU athletics calendar feed: `https://fduknights.com/calendar.ashx/calendar.ics`
+Event data comes from each school's public athletics calendar feed. FDU's is `https://fduknights.com/calendar.ashx/calendar.ics`
