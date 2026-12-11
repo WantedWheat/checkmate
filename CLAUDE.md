@@ -51,9 +51,16 @@ Before building any feature, read `docs/PRD.md` (what and why) and `docs/ROADMAP
 
 Fill these in as the project grows.
 
-- `npm run dev`: local dev server
-- `npm test`: run tests
+- `npm run dev`: local dev server at http://localhost:3000
+- `npm run build`: production build (run before opening a PR; Vercel runs the same build)
 - `npm run lint`: lint
+- `npm test`: run tests (not set up yet; Vitest arrives with the ICS importer)
+
+## Next.js version notes
+
+App code lives in `src/app/`. Next.js writes these notes and re-adds them during `next dev`:
+
+@AGENTS.md
 
 ## Later (not before launch)
 
