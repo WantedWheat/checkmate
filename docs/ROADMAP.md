@@ -27,10 +27,6 @@ Code:
 - [ ] Create the GitHub repo `pulse` and add these starter docs
 - [ ] Create accounts: Vercel and Supabase (sign in with GitHub)
 
-People (this matters more than the code):
-- [ ] Tell the SAAC president about the idea before anyone else does. SAAC will run it on campus, so they should hear it first.
-- [ ] Email the athletics compliance office one question: can athletes get merch or prizes for attending other teams' home games, and are team-level rewards simpler?
-
 ## M1: The calendar is live (Dec 17 to 23)
 
 Ship something on day one, even if it's ugly.
@@ -73,7 +69,6 @@ Ship something on day one, even if it's ugly.
 - [ ] **Beta game: Fri Jan 8, men's basketball vs Chicago State, 7 p.m.** Everyone checks in.
 - [ ] Watch people use it without helping them. Fix the top 3 problems.
 - [ ] **Pitch the athletic director and athletics marketing, with the working app on your phone.** Ask for: (1) their blessing and branding OK, (2) merch prizes through marketing, (3) a staff admin, (4) a mention in athletics communications. Make clear that you own the app and FDU is the pilot school, then send a short email afterward confirming what you agreed.
-- [ ] Get the compliance answer in writing and set the prize rules to match it.
 
 ## M5: Launch prep (Jan 14 to 19)
 
