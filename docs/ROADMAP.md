@@ -24,8 +24,8 @@ Game dates and times come from the fduknights.com schedule as of Dec 10, 2026. C
 ## M0: Setup (Dec 10 to 16, finals week; one hour max)
 
 Code:
-- [ ] Create the GitHub repo `pulse` and add these starter docs
-- [ ] Create accounts: Vercel and Supabase (sign in with GitHub)
+- [x] Create the GitHub repo `pulse` and add these starter docs
+- [x] Create accounts: Vercel and Supabase (sign in with GitHub)
 
 ## M1: The calendar is live (Dec 17 to 23)
 
