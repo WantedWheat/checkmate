@@ -1,10 +1,10 @@
-# Checkmate: project notes for Claude Code
+# Pulse: project notes for Claude Code
 
 Claude Code reads this file automatically at the start of every session. Keep it short and current.
 
 ## What this is
 
-Checkmate is a mobile-first web app (installable as a PWA) that gets student-athletes to show up for each other's home games. I (Brandon) own and build it. FDU is the pilot school, and its SAAC runs the program on campus through admin accounts. Athletes check in at home games, earn points for their team, and teams compete on a leaderboard. It also gives SAAC and athletics staff one place to tell athletes what's coming up.
+Pulse is a mobile-first web app (installable as a PWA) that gets student-athletes to show up for each other's home games. I (Brandon) own and build it. FDU is the pilot school, and its SAAC runs the program on campus through admin accounts. At FDU the program is called the Checkmate Challenge (a nod to SAAC's 2011 program); keep that name for FDU's program only, not the app. Athletes check in at home games, earn points for their team, and teams compete on a leaderboard. It also gives SAAC and athletics staff one place to tell athletes what's coming up.
 
 Later phases: open it to all FDU students, then clubs and organizations, then other mid-major schools.
 

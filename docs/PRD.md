@@ -1,6 +1,6 @@
-# Checkmate: Product Requirements (MVP)
+# Pulse: Product Requirements (MVP)
 
-*Working name, which may change. At FDU, the program revives SAAC's 2011 "Checkmate Challenge," which gave teams points for supporting each other.*
+*Working name, which may change. At FDU, the program runs on Pulse as the Checkmate Challenge, reviving SAAC's 2011 program of the same name, which gave teams points for supporting each other.*
 
 Status: draft, December 2026. Owner: Brandon, who created and maintains the app. Pilot school: FDU, where SAAC runs the program on campus.
 
