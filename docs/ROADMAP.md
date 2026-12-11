@@ -30,7 +30,7 @@ Code:
 ## M1: The calendar is live (Dec 17 to 23)
 
 Ship something on day one, even if it's ugly.
-- [ ] Scaffold Next.js + TypeScript + Tailwind; deploy "hello world" to Vercel
+- [x] Scaffold Next.js + TypeScript + Tailwind; deploy "hello world" to Vercel
 - [ ] Supabase project; first migration (schools, teams, events)
 - [ ] Save `fdu-calendar.ics` as a test fixture
 - [ ] ICS importer: parse, detect sport/opponent/home, upsert by UID, with tests
