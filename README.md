@@ -1,12 +1,12 @@
-# Checkmate
+# Pulse
 
 Get student-athletes to show up for each other.
 
-Checkmate is a mobile web app that gets student-athletes to each other's games. It shows every event in one place, lets athletes check in at home games with a rotating QR code, and ranks teams on a leaderboard by points per rostered athlete.
+Pulse is a mobile web app that gets student-athletes to each other's games. It shows every event in one place, lets athletes check in at home games with a rotating QR code, and ranks teams on a leaderboard by points per rostered athlete.
 
 **Owner:** built and maintained by Brandon.
 
-**Pilot school:** Fairleigh Dickinson University. FDU's Student-Athlete Advisory Committee (SAAC) runs the program on campus through admin accounts in the app. At FDU, the program revives SAAC's 2011 Checkmate Challenge.
+**Pilot school:** Fairleigh Dickinson University. FDU's Student-Athlete Advisory Committee (SAAC) runs the program on campus through admin accounts in the app. At FDU, the program runs on Pulse as the Checkmate Challenge, a nod to SAAC's 2011 program of the same name.
 
 **Status:** building the MVP over winter break 2026-27; target launch is the first week of spring classes.
 

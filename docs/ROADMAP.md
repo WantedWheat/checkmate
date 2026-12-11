@@ -1,4 +1,4 @@
-# Checkmate: Winter Break Roadmap
+# Pulse: Winter Break Roadmap
 
 **Target:** MVP live for the first week of spring classes (classes begin **Tue Jan 19, 2027**).
 **Rule:** feature freeze on **Sat Jan 16**. After that, only bug fixes. New ideas go in a GitHub issue labeled `later`.
@@ -24,7 +24,7 @@ Game dates and times come from the fduknights.com schedule as of Dec 10, 2026. C
 ## M0: Setup (Dec 10 to 16, finals week; one hour max)
 
 Code:
-- [ ] Create the GitHub repo `checkmate` and add these starter docs
+- [ ] Create the GitHub repo `pulse` and add these starter docs
 - [ ] Create accounts: Vercel and Supabase (sign in with GitHub)
 
 People (this matters more than the code):
