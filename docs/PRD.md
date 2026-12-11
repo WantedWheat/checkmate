@@ -131,7 +131,7 @@ Native apps, other schools, a general-student mode, a prize store, push notifica
 
 ## 10. Open questions (settle before launch)
 
-- [ ] **Compliance:** can athletes get merch or prizes for attending other teams' games? Are team-level rewards (a trophy, a team meal) simpler? Ask the athletics compliance office in writing.
+- [x] **Compliance (resolved):** can athletes get merch or prizes for attending other teams' games? Yes: athletes are eligible for rewards that aren't tied to competing.
 - [ ] **Partnership:** when you pitch athletics, confirm in a short follow-up email that you own the app, FDU is the pilot school, and you'll export or delete FDU's data whenever they ask.
 - [ ] **Branding:** may FDU's program use the FDU name and Knights marks inside the app? Who approves? Keep the design unbranded until someone says yes.
 - [ ] **Prizes:** what can athletics marketing provide, and when (monthly, or end of season)?
